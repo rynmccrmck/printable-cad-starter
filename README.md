@@ -1,6 +1,6 @@
 # Printable CAD starter
 
-A repository-local Codex skill and Python toolkit for designing printable parts for the Snapmaker U1. Open this directory in Codex so it can read AGENTS.md and the skill. The locked Python environment targets Apple Silicon macOS and requires uv.
+A repository-local agent skill and Python toolkit for designing printable parts for 3d printers (tested with Snapmaker U1). Open this directory in a coding session so it can read AGENTS.md and the skill. The locked Python environment targets Apple Silicon macOS and requires uv.
 
 ```sh
 uv sync --locked
@@ -9,7 +9,7 @@ uv run --locked pytest tests
 
 ## Start a design
 
-Ask Codex to create a design under `projects/<name>/`. Give it the part's function, mating dimensions, available material, and print constraints. These folders are ignored by Git. The model entry point is `model.py` with a `build()` function returning a sequence of named `components.model.Body` objects. Optional `validate(bodies)` and `print_layout(bodies)` functions check the design and position it on the bed. Keep the brief, parameters, tests and print observations alongside the model.
+Ask your agent to create a design under `projects/<name>/`. Give it the part's function, mating dimensions, available material, and print constraints. These folders are ignored by Git. The model entry point is `model.py` with a `build()` function returning a sequence of named `components.model.Body` objects. Optional `validate(bodies)` and `print_layout(bodies)` functions check the design and position it on the bed. Keep the brief, parameters, tests and print observations alongside the model.
 
 For a project named `cable-guide`, run the following from the repository root.
 
