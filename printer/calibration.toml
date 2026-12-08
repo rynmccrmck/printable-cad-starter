@@ -1,0 +1,18 @@
+[assumed]
+sliding_per_side_mm = 0.25
+minimum_wall_nozzle_widths = 3
+elephant_foot_relief_mm = 0.25
+
+# For each tested setup add a table under measured. Use an identifier for the
+# exact material/spool/profile combination, then record observations in calibration/.
+# [measured.example]
+# nozzle_mm = 0.4
+# material = "exact spool and material"
+# process = "slicer preset, layer height and extrusion widths"
+# sliding_per_side_mm = 0.25
+# pin_hole_diametral_mm = 0.20
+# snap_per_side_mm = 0.25
+# hinge_radial_mm = 0.30
+# press_diametral_mm = -0.10
+# minimum_text_height_mm = 3.0
+# minimum_colour_detail_mm = 0.8

@@ -1,0 +1,13 @@
+[machine]
+name = "Snapmaker U1"
+build_volume_mm = [270, 270, 270]
+nozzle_mm = 0.4
+official_presets = "https://github.com/Snapmaker/Orca_Presets"
+orca_preset = "Snapmaker U1 (0.4 nozzle)"
+
+# Suggested mapping. Confirm physical slots before slicing.
+[toolheads]
+1 = "yellow"
+2 = "white"
+3 = "black"
+4 = "red"
